@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. The `inky-rb` gem stays on RubyGems and version 1.x keeps working. Inky continues as [Inky 2](https://github.com/foundation/inky), which has a Ruby gem in beta, [`inky-email`](https://rubygems.org/gems/inky-email). That gem does not have Rails integration yet.
+
 # Inky
 
 [![Gem Version](https://badge.fury.io/rb/inky-rb.svg)](https://badge.fury.io/rb/inky-rb) [![Build Status](https://travis-ci.org/zurb/inky-rb.svg?branch=master)](https://travis-ci.org/zurb/inky-rb)
